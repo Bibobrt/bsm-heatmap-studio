@@ -1,38 +1,57 @@
-# Black-Scholes Heatmap Studio 📊
+# 🏦 Master Finance Studio
 
-Une application interactive complète pour visualiser et analyser le modèle de Black-Scholes-Merton à travers des heatmaps dynamiques.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://streamlit-app-studio.streamlit.app/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
-## 🚀 Fonctionnalités
+Une suite analytique interactive conçue pour les professionnels de la finance, les quants et les étudiants en master finance. Cette plateforme regroupe des outils allant du snapshot de marché en temps réel au pricing d'options exotiques par Monte Carlo.
 
-- **4 Heatmaps en simultané** : Visualisez les primes Call/Put et deux autres métriques de votre choix (Grecques, Probabilités ITM).
-- **Flexibilité totale des axes** : Choisissez n'importe quel paramètre (Moneyness, Spot, Strike, Volatilité, Temps, Taux, Dividendes) pour les axes X et Y.
-- **Support des dividendes** : Implémentation du modèle de Black-Scholes-Merton incluant le taux de dividende continu *q*.
-- **Probabilités ITM** : Visualisation des probabilités de finir dans la monnaie ($N(d_2)$).
-- **Interface Premium** : Design sombre, palettes de couleurs personnalisables, et interactivité fluide via Streamlit et Plotly.
-
-## 🛠 Installation
-
-1. Assurez-vous d'avoir Python installé.
-2. Installez les dépendances nécessaires :
+## 🚀 Installation Rapide
 
 ```bash
-pip install streamlit plotly scipy numpy
+# 1. Cloner le dépôt
+git clone https://github.com/Bibobrt/Master-Finance-Studio.git
+cd Master-Finance-Studio/streamlit-app-studio
+
+# 2. Installer les dépendances
+pip install -r requirements.txt
+
+# 3. Lancer l'application
+streamlit run app.py
 ```
 
-## 🏃 Comment lancer l'application
+## 🛠️ Modules de l'Application
 
-Lancez la commande suivante à la racine du projet :
+### 🌍 Marché & Portefeuille
 
-```bash
-streamlit run "graph codes/bsm_streamlit_heatmap.py"
-```
+* **Market Snapshot** : Tableaux de bord financiers (Indices, Forex, Taux souverains, Inflation YoY, Swaps).
+* **Stock Dashboard** : Analyse technique, fondamentaux et graphiques historiques par ticker.
+* **Portfolio Optimizer** : Optimisation de Markowitz, frontière efficiente et calcul du ratio de Sharpe optimal.
 
-L'application s'ouvrira automatiquement dans votre navigateur par défaut (généralement sur `http://localhost:8501`).
+### 🧩 Pricing & Stratégies d'Options
 
-## 📁 Structure du projet
+* **Strategy Builder** : Simulateur multi-legs (Straddle, Condor, Spreads) avec visualisation du P&L instantané vs maturité.
+* **Exotic Options Pricer** : Moteur Monte Carlo (GBM) avec éditeur de payoff Python (Asiatiques, Barrières, Lookbacks).
+* **Black Scholes & Binomial** : Modèles de pricing analytiques et par arbre (Cox-Ross-Rubinstein) pour options Européennes et Américaines.
 
-- `graph codes/` : Contient le code source de l'application Streamlit ainsi que d'autres scripts de visualisation 2D et 3D des Grecques.
-- `README.md` : Ce fichier.
+### ⚖️ Analyse de Risque & Grecques
 
----
-Développé par [Thibault Berton](https://www.linkedin.com/in/thibault-berton/)
+* **Hedging & Gamma Scalping** : Simulateur de re-hedging dynamique pour comprendre la décomposition du P&L.
+* **Options Sensitivities (Greeks)** : Analyse détaillée de Δ (Delta), Γ (Gamma), Θ (Theta), ν (Vega) et ρ (Rho).
+* **3D Surfaces & Heatmaps** : Visualisation multidimensionelle des prix et des sensibilités.
+
+### 🎲 Données & Simulations
+
+* **Monte Carlo Studio** : Projection de trajectoires de prix et analyse du risque (VaR, Expected Shortfall).
+* **Correlation Matrix** : Analyse des relations croisées entre actifs financiers.
+
+## 🏗️ Architecture du Projet
+
+* `app.py` : Entrée principale et système de navigation multi-pages.
+* `branding.py` : Composants UI réutilisables (En-têtes, liens profil).
+* `pages/` : Ensemble des modules métiers indépendants.
+* `requirements.txt` : Liste exhaustive des bibliothèques nécessaires.
+
+## 👤 Auteur
+
+**Thibault Berton** – Étudiant en Master Finance / ESCP.
+[LinkedIn](https://www.linkedin.com/in/thibault-berton/)

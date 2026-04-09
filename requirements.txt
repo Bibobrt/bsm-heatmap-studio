@@ -1,4 +1,9 @@
-streamlit
-plotly
-scipy
-numpy
+streamlit>=1.36.0
+pandas>=2.0.0
+numpy>=1.24.0
+yfinance>=0.2.40
+plotly>=5.15.0
+scipy>=1.10.0
+requests>=2.31.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
